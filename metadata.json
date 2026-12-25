@@ -1,0 +1,6 @@
+{
+  "name": "دار الإمارات — سجاد حسن شمير الغياض",
+  "description": "مقال فكري منشور بأسلوب صحيفة دار الإمارات يتناول الرؤية الفكرية للكاتب سجاد حسن شمير الغياض ومشروع كتاب «الإنسان في زمن التحولات».",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
